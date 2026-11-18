@@ -142,6 +142,15 @@ Current bridge:
 nixos.nix '{"action":"search","source":"nixos","type":"packages","query":"ripgrep","limit":3}'
 ```
 
+## Development
+
+Enter the shared Home environment with `devenv shell`, then install the locked dependencies and run the package check:
+
+```sh
+bun install --frozen-lockfile
+bun run check
+```
+
 ## Install
 
 ```bash
