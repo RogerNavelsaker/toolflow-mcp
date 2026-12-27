@@ -4,7 +4,7 @@ Issues, specs, and plans for this repo live git-natively in **Seeds** (`sd`, `.s
 
 Never hand-edit `.seeds/*.jsonl` or `.mulch/expertise/*.jsonl`; always use the `sd` and `ml` CLIs (which handle file locking, schema validation, and deduplication).
 
-> **PATH note for `tr`**: In the devenv toolchain, `tr` resolves to `terrarium` (`~/.devenv/profile/bin/tr`), shadowing POSIX `/usr/bin/tr`. Use `terrarium` explicitly in minimal non-devenv shells, and call `/usr/bin/tr` explicitly whenever POSIX character translation is needed in shell pipelines.
+> **PATH note for `tr`**: In the den toolchain, `tr` resolves to `terrarium`, shadowing POSIX `/usr/bin/tr`. Use `terrarium` explicitly in minimal shells, and call `/usr/bin/tr` explicitly whenever POSIX character translation is needed in shell pipelines.
 
 ## Session lifecycle
 

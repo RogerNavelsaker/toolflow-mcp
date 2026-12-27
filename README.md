@@ -144,7 +144,7 @@ nixos.nix '{"action":"search","source":"nixos","type":"packages","query":"ripgre
 
 ## Development
 
-Enter the shared Home environment with `devenv shell`, then install the locked dependencies and run the package check:
+Enter the shared Home environment with `den shell`, then install the locked dependencies and run the package check:
 
 ```sh
 bun install --frozen-lockfile
