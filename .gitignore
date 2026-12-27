@@ -2,5 +2,6 @@ node_modules
 dist
 .env
 toolflow.secrets.json
-.devenv/
 .direnv/
+.den/.cache
+.den/.gc-root
